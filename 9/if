@@ -1,62 +1,7 @@
-описание работы функции if
-
-первая часть - как часть выражения
-выражение: один if x > 5 иначе 4
-x if c else y
-
-часть два - как планировщик следующей команды
-if a == 7:
-return 7 
-else
-return 8
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 
-        body {
-            font-family: system-ui, -apple-system, sans-serif;
-            line-height: 1.6;
-            color: #222;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-        h1, h2 {
-            color: #111;
-            border-bottom: 1px solid #e0e0e0;
-            padding-bottom: 8px;
-        }
-        pre {
-            background-color: #f4f4f6;
-            border-left: 4px solid #3b82f6;
-            padding: 12px 16px;
-            overflow-x: auto;
-            border-radius: 4px;
-        }
-        code {
-            font-family: Consolas, Monaco, monospace;
-            background-color: #f4f4f6;
-            padding: 2px 5px;
-            border-radius: 3px;
-        }
-        pre code {
-            background-color: transparent;
-            padding: 0;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-        th, td {
-            border: 1px solid #d1d5db;
-            padding: 10px 12px;
-            text-align: left;
-        }
-        th {
-            background-color: #f9fafb;
-        }
-    </style>
 </head>
 <body>
 
