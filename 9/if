@@ -1,1 +1,156 @@
+описание работы функции if
 
+первая часть - как часть выражения
+выражение: один if x > 5 иначе 4
+x if c else y
+
+часть два - как планировщик следующей команды
+if a == 7:
+return 7 
+else
+return 8
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Описание работы конструкции if</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h1, h2 {
+            color: #111;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 8px;
+        }
+        pre {
+            background-color: #f4f4f6;
+            border-left: 4px solid #3b82f6;
+            padding: 12px 16px;
+            overflow-x: auto;
+            border-radius: 4px;
+        }
+        code {
+            font-family: Consolas, Monaco, monospace;
+            background-color: #f4f4f6;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        pre code {
+            background-color: transparent;
+            padding: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #d1d5db;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Описание работы конструкции <code>if</code></h1>
+    <p>
+        В программировании (в частности, в языке Python) конструкция <strong><code>if</code></strong> 
+        может работать в двух разных ролях: вычислять конкретное значение прямо внутри строки кода или 
+        управлять потоком выполнения программы.
+    </p>
+
+    <section>
+        <h2>1. <code>if</code> как часть выражения (тернарный оператор)</h2>
+        <p>
+            В этой роли <code>if</code> — это <strong>выражение</strong>, которое всегда возвращает одно из двух значений 
+            в зависимости от условия. Его можно сразу присвоить переменной или использовать внутри формул.
+        </p>
+
+        <p><strong>Синтаксис:</strong></p>
+        <pre><code>значение_если_истина if условие else значение_если_ложь</code></pre>
+
+        <p><strong>Пример работы:</strong></p>
+        <pre><code>result = 1 if x &gt; 5 else 4</code></pre>
+
+        <ul>
+            <li><strong>Шаг 1.</strong> Программа проверяет условие в центре: <code>x &gt; 5</code>.</li>
+            <li><strong>Шаг 2.</strong> Если условие истинно (<code>True</code>), всё выражение превращается в <code>1</code>.</li>
+            <li><strong>Шаг 3.</strong> Если условие ложно (<code>False</code>), всё выражение превращается в <code>4</code>.</li>
+            <li><strong>Итог:</strong> В переменную <code>result</code> записывается либо <code>1</code>, либо <code>4</code>. Ветка <code>else</code> здесь обязательна.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2. <code>if</code> как планировщик следующей команды (условный оператор)</h2>
+        <p>
+            В этой роли <code>if</code> выступает как развилка на дороге. Он не возвращает значений сам по себе, а 
+            <strong>определяет, какие строки кода будут выполнены дальше</strong>, а какие программа пропустит.
+        </p>
+
+        <p><strong>Синтаксис:</strong></p>
+        <pre><code>if условие:
+    блок_команд_1
+else:
+    блок_команд_2</code></pre>
+
+        <p><strong>Пример работы:</strong></p>
+        <pre><code>if a == 7:
+    return 7
+else:
+    return 8</code></pre>
+
+        <ul>
+            <li><strong>Шаг 1.</strong> Программа проверяет условие <code>a == 7</code>.</li>
+            <li><strong>Шаг 2.</strong> Если условие истинно, выполняется команда <code>return 7</code>, а блок <code>else</code> игнорируется.</li>
+            <li><strong>Шаг 3.</strong> Если условие ложно, программа переходит к блоку <code>else</code> и выполняет <code>return 8</code>. Ветка <code>else</code> здесь необязательна.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Главные отличия</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Характеристика</th>
+                    <th><code>if</code> как выражение (<code>x if c else y</code>)</th>
+                    <th><code>if</code> как планировщик (<code>if c: ... else: ...</code>)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Главная цель</strong></td>
+                    <td>Получить и вернуть одно из двух значений</td>
+                    <td>Выбрать, какой блок кода выполнить</td>
+                </tr>
+                <tr>
+                    <td><strong>Обязательность <code>else</code></strong></td>
+                    <td>Всегда обязателен</td>
+                    <td>Необязателен</td>
+                </tr>
+                <tr>
+                    <td><strong>Что можно писать внутри</strong></td>
+                    <td>Только значения или простые вычисления</td>
+                    <td>Любые команды, циклы, вызовы функций</td>
+                </tr>
+                <tr>
+                    <td><strong>Где используется</strong></td>
+                    <td>Внутри присваиваний, <code>return</code>, списков</td>
+                    <td>Как самостоятельный управляющий блок</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</body>
+</html>
